@@ -1,33 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
-<title id="title">Anurag Gupta | Exploring machine learning systems</title><desc id="desc">An editorial illustration of flowing signals and a layered computational system.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="708" viewBox="0 0 1200 708" role="img" aria-labelledby="title desc">
+<title id="title">The Inference Line — Anurag Gupta</title><desc id="desc">A conceptual metro map of autoregressive language model inference. Text is tokenized, transformer math runs with memory, decoding emits a token, and the token returns to the context. Animated trains follow computation and cached states. This is a diagram, not measured model output.</desc>
 <defs>
-  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0d151e"/><stop offset="1" stop-color="#182e35"/></linearGradient>
-  <linearGradient id="edge"><stop stop-color="#8de2cc"/><stop offset=".65" stop-color="#4d948c"/><stop offset="1" stop-color="#204b54"/></linearGradient>
-  <radialGradient id="light"><stop stop-color="#5fceb2" stop-opacity=".24"/><stop offset="1" stop-color="#5fceb2" stop-opacity="0"/></radialGradient>
-  <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#d4f5e9" stroke-opacity=".07"/></pattern>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101a2c"/><stop offset="1" stop-color="#221c38"/></linearGradient>
+ <linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#27354d"/><stop offset="1" stop-color="#19243a"/></linearGradient>
+ <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#8198bc" stroke-opacity=".095"/></pattern>
+ <radialGradient id="halo"><stop stop-color="#f6c177" stop-opacity=".18"/><stop offset="1" stop-color="#f6c177" stop-opacity="0"/></radialGradient>
+ <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="5"/></filter>
+ <style>text{font-family:Arial,Helvetica,sans-serif}.mono{font-family:Consolas,'Liberation Mono',monospace}.label{font-size:17px;letter-spacing:2px;fill:#aabbd0}.title{font-weight:700;fill:#f3f4f5}.sub{fill:#c2cedd;font-size:20px}.small{fill:#aabbd0;font-size:16px}@media(prefers-reduced-motion:reduce){.motion{display:none}}</style>
 </defs>
-<rect x="1" y="1" width="1198" height="388" rx="22" fill="url(#bg)" stroke="#416b6c" stroke-width="2"/>
-<rect x="625" y="2" width="573" height="386" rx="20" fill="url(#grid)"/>
-<ellipse cx="930" cy="161" rx="290" ry="190" fill="url(#light)"/>
-<path d="M43 48H83" stroke="#8de2cc" stroke-width="2" stroke-linecap="round"/>
-<text x="100" y="54" font-family="monospace" font-size="16" letter-spacing="2" fill="#8de2cc">FIELD NOTES / 001</text>
-<text x="45" y="137" font-family="Georgia, serif" font-size="76" font-weight="400" fill="#f5f2e8">Anurag</text>
-<text x="45" y="214" font-family="Georgia, serif" font-size="76" font-weight="400" fill="#f5f2e8">Gupta<tspan fill="#8de2cc">.</tspan></text>
-<text x="49" y="258" font-family="Arial, sans-serif" font-size="21" fill="#c1d3d2">Exploring machine learning systems</text>
-<text x="49" y="292" font-family="Arial, sans-serif" font-size="18" fill="#9cb9b7">Numerical computing  /  Backend engineering</text>
-<rect x="48" y="321" width="306" height="36" rx="18" fill="#10242b" stroke="#547e7d"/><circle cx="68" cy="339" r="4" fill="#8de2cc"/><text x="82" y="344" font-size="15" font-family="monospace" fill="#c3e2db">B.Sc. Computer Science · 2028</text>
-<g transform="translate(655 4)">
-  <path d="M20 199C105 199 98 77 170 77S238 147 280 147 356 60 412 60 481 92 503 92" stroke="#4a797d" stroke-width="1.4" fill="none" stroke-dasharray="5 5"/>
-  <path d="M20 224C105 224 98 102 170 102S238 172 280 172 356 85 412 85 481 117 503 117" stroke="url(#edge)" stroke-width="2" fill="none"/>
-  <path d="M20 249C105 249 98 127 170 127S238 197 280 197 356 110 412 110 481 142 503 142" stroke="#4c8985" stroke-width="1.2" opacity=".66" fill="none"/>
-  <g fill="#8de2cc"><circle cx="170" cy="102" r="4"/><circle cx="280" cy="172" r="4"/><circle cx="412" cy="85" r="4"/></g>
-  <circle r="6" fill="#f5f2e8"><animateMotion path="M20 224C105 224 98 102 170 102S238 172 280 172 356 85 412 85 481 117 503 117" dur="7s" repeatCount="indefinite"/></circle>
-  <circle r="3.5" fill="#8de2cc"><animateMotion path="M20 249C105 249 98 127 170 127S238 197 280 197 356 110 412 110 481 142 503 142" begin="-3.5s" dur="7s" repeatCount="indefinite"/></circle>
-  <g stroke="#86ccbd" stroke-width="1.2" fill="#10262e" stroke-linejoin="round">
-    <path d="m195 266 108-44 108 44-108 44z" fill-opacity=".76"/><path d="m195 244 108-44 108 44-108 44z" fill-opacity=".86"/><path d="m195 222 108-44 108 44-108 44z" fill="#215052"/>
-    <path d="m249 222 54-22 54 22-54 22z" fill="#8de2cc" fill-opacity=".28" stroke="#8de2cc"/><path d="M303 200v44M249 222h108" opacity=".6"/>
-  </g>
-  <g font-family="monospace" fill="#a4c9c4" font-size="11" letter-spacing="1"><text x="20" y="182">INPUT</text><text x="224" y="143">TRANSFORM</text><text x="402" y="49">OUTPUT</text><text x="245" y="344">SYSTEM LAYERS</text></g>
-  <circle cx="303" cy="222" r="41" fill="none" stroke="#a1e9d5" stroke-width=".8" opacity=".4"><animate attributeName="r" values="30;53;30" dur="5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".5;.1;.5" dur="5s" repeatCount="indefinite"/></circle>
-</g>
+<rect x="1" y="1" width="1198" height="706" rx="28" fill="url(#bg)" stroke="#57647b" stroke-width="2"/>
+<rect x="2" y="2" width="1196" height="704" rx="27" fill="url(#grid)"/>
+<ellipse cx="1038" cy="17" rx="300" ry="245" fill="url(#halo)"/>
+<!-- editorial header -->
+<rect x="38" y="36" width="37" height="37" rx="9" fill="#f6bd7c"/>
+<path d="M49 58l8-11 8 11M52 55h10" fill="none" stroke="#172337" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="88" y="51" font-size="21" class="title">ANURAG GUPTA</text><text x="89" y="70" class="small mono">B.Sc. CS ’28 · Mumbai</text>
+<rect x="866" y="39" width="293" height="32" rx="16" fill="#233246" stroke="#6c879a"/>
+<circle cx="883" cy="55" r="5" fill="#8be9d4"/><text x="896" y="61" font-size="15" fill="#caf5ec" class="mono">ML SYSTEMS / LEARNING LOG</text>
+<text x="38" y="130" font-size="58" class="title" letter-spacing="-2">One token. A whole system.</text>
+<text x="40" y="166" font-size="22" fill="#c7d0e6">I want to understand the machinery behind the magic.</text>
+<line x1="40" y1="188" x2="1160" y2="188" stroke="#536079"/>
+<text x="42" y="216" class="label mono">THE INFERENCE LINE</text>
+<text x="1158" y="216" text-anchor="end" class="small mono">01 / CONCEPTUAL SYSTEM MAP</text>
+<!-- station cards -->
+<g transform="translate(42 239)"><rect width="248" height="135" rx="12" fill="url(#card)" stroke="#576981"/><text x="17" y="27" class="label mono" fill="#f6c177">01 / REQUEST</text><text x="17" y="55" font-size="23" class="title">What is memory?</text><rect x="17" y="75" width="214" height="37" rx="5" fill="#101b2e"/><path d="M28 88h82m-82 11h62" stroke="#f6c177" stroke-width="2.5" stroke-linecap="round"/><text x="219" y="99" text-anchor="end" font-size="16" class="mono" fill="#f6c177">TEXT</text><path d="M124 135V161" stroke="#f6c177" stroke-width="2" stroke-dasharray="4 3"/></g>
+<g transform="translate(331 239)"><rect width="248" height="135" rx="12" fill="url(#card)" stroke="#576981"/><text x="17" y="27" class="label mono">02 / TOKENIZE</text><text x="17" y="55" font-size="23" class="title">Text → token IDs</text><g font-size="14" fill="#f4dfbc" class="mono"><rect x="17" y="75" width="47" height="34" rx="5" fill="#5c452f"/><text x="23" y="96">What</text><rect x="70" y="75" width="34" height="34" rx="5" fill="#5c452f"/><text x="77" y="96">is</text><rect x="110" y="75" width="84" height="34" rx="5" fill="#5c452f"/><text x="120" y="96">memory</text><rect x="200" y="75" width="31" height="34" rx="5" fill="#5c452f"/><text x="210" y="96">?</text></g><path d="M124 135V161" stroke="#f6c177" stroke-width="2" stroke-dasharray="4 3"/></g>
+<g transform="translate(620 239)"><rect width="248" height="135" rx="12" fill="url(#card)" stroke="#576981"/><text x="17" y="27" class="label mono">03 / TRANSFORM</text><text x="17" y="55" font-size="23" class="title">Embedding + layers</text><g transform="translate(17 71)"><rect width="47" height="45" rx="4" fill="#131f32" stroke="#7a8da8"/><path d="M8 8h31M8 22h31M8 36h31M8 8v28M23 8v28M39 8v28" stroke="#8be9d4" opacity=".7"/><path d="M65 23h23" stroke="#f6c177" stroke-width="2"/><path d="m83 17 6 6-6 6" fill="none" stroke="#f6c177" stroke-width="2"/><rect x="103" width="111" height="45" rx="6" fill="#101b2d"/><text x="158" y="20" text-anchor="middle" font-size="17" fill="#9feee3" class="mono">Q·Kᵀ</text><text x="158" y="36" text-anchor="middle" font-size="13" fill="#b9c9dd">Attention · FFN</text></g><path d="M124 135V161" stroke="#f6c177" stroke-width="2" stroke-dasharray="4 3"/></g>
+<g transform="translate(909 239)"><rect width="248" height="135" rx="12" fill="url(#card)" stroke="#576981"/><text x="17" y="27" class="label mono">04 / DECODE</text><text x="17" y="55" font-size="23" class="title">Choose next token</text><g transform="translate(17 72)"><rect width="124" height="11" rx="5" fill="#f6c177"/><rect y="18" width="77" height="9" rx="4" fill="#7299ae"/><rect y="34" width="43" height="9" rx="4" fill="#51647c"/><rect x="149" width="65" height="43" rx="6" fill="#543e2f"/><text x="181" y="27" text-anchor="middle" class="mono" font-size="17" fill="#ffd79d">Data</text></g><path d="M124 135V161" stroke="#f6c177" stroke-width="2" stroke-dasharray="4 3"/></g>
+<!-- main route -->
+<path d="M165 405H1033" stroke="#101828" stroke-width="15" stroke-linecap="round"/><path d="M165 405H1033" stroke="#f6bd7c" stroke-width="7" stroke-linecap="round"/>
+<g fill="#172237" stroke="#f6bd7c" stroke-width="4"><circle cx="166" cy="405" r="11"/><circle cx="455" cy="405" r="11"/><circle cx="744" cy="405" r="11"/><circle cx="1033" cy="405" r="11"/></g>
+<g class="motion"><circle r="19" fill="#ffd6a2" opacity=".65" filter="url(#glow)"><animateMotion path="M165 405H1033" dur="7s" repeatCount="indefinite"/></circle><rect x="-19" y="-7" width="38" height="14" rx="6" fill="#fce4b8" stroke="#422b27" stroke-width="1.5"><animateMotion path="M165 405H1033" dur="7s" repeatCount="indefinite"/></rect></g>
+<!-- memory / repeated generation tracks -->
+<path d="M744 405v36q0 22-22 22H375q-22 0-22 22v16" stroke="#101828" stroke-width="12" fill="none" stroke-linecap="round"/><path d="M744 405v36q0 22-22 22H375q-22 0-22 22v16" stroke="#8be9d4" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M1033 405v40q0 19-19 19H886q-21 0-21 20v7" stroke="#ab99e9" stroke-width="4" stroke-linecap="round" fill="none" stroke-dasharray="9 8"><animate attributeName="stroke-dashoffset" values="0;-34" dur="2.2s" repeatCount="indefinite"/></path>
+<g class="motion"><circle r="6" fill="#d0fff1"><animateMotion path="M744 405v36q0 22-22 22H375q-22 0-22 22v16" dur="4.8s" repeatCount="indefinite"/></circle></g>
+<g transform="translate(42 493)"><rect width="605" height="124" rx="13" fill="#172e3b" stroke="#528f96"/><rect x="16" y="17" width="102" height="88" rx="6" fill="#10242f" stroke="#4e9e9e"/><g fill="#8be9d4"><rect x="28" y="29" width="19" height="19" rx="3" opacity=".8"/><rect x="54" y="29" width="19" height="19" rx="3" opacity=".36"/><rect x="80" y="29" width="19" height="19" rx="3" opacity=".8"/><rect x="28" y="56" width="19" height="19" rx="3" opacity=".5"/><rect x="54" y="56" width="19" height="19" rx="3" opacity=".8"/><rect x="80" y="56" width="19" height="19" rx="3" opacity=".2"/></g><rect class="motion" x="28" y="29" width="19" height="19" rx="3" fill="#d2ffef"><animate attributeName="opacity" values="0;1;0" dur="2.8s" repeatCount="indefinite"/></rect><text x="137" y="31" font-size="15" letter-spacing="2" fill="#8be9d4" class="mono">MEMORY LINE</text><text x="137" y="58" font-size="24" class="title">KV cache &amp; data movement</text><text x="137" y="84" font-size="18" fill="#b8d5d7">Reuse past keys and values during decoding.</text><text x="137" y="106" font-size="17" fill="#aabbd0">Memory, bandwidth, and compute shape latency.</text></g>
+<g transform="translate(664 493)"><rect width="493" height="124" rx="13" fill="#28263f" stroke="#7b70ab"/><text x="20" y="32" font-size="15" letter-spacing="2" fill="#cabdff" class="mono">RETURN LINE</text><text x="20" y="60" font-size="25" class="title">Generate. Append. Repeat.</text><text x="20" y="86" font-size="18" fill="#d9d2e8">Each new token joins the context.</text><path d="M416 80a23 23 0 1 1 23-23" stroke="#c6b9ff" stroke-width="3" fill="none" stroke-linecap="round"/><path d="m429 48 10 10 10-10" stroke="#c6b9ff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle class="motion" cx="439" cy="57" r="4" fill="#fff"><animateTransform attributeName="transform" type="rotate" from="0 416 57" to="360 416 57" dur="4s" repeatCount="indefinite"/></circle></g>
+<line x1="42" x2="1158" y1="640" y2="640" stroke="#526079"/>
+<g class="mono" font-size="15"><rect x="42" y="657" width="25" height="5" rx="2.5" fill="#f6bd7c"/><text x="77" y="665" fill="#d8dfeb">COMPUTATION</text><rect x="236" y="657" width="25" height="5" rx="2.5" fill="#8be9d4"/><text x="271" y="665" fill="#d8dfeb">MEMORY</text><rect x="380" y="657" width="25" height="5" rx="2.5" fill="#ab99e9"/><text x="415" y="665" fill="#d8dfeb">GENERATION LOOP</text><text x="1158" y="665" text-anchor="end" fill="#aebbd0">Illustrative tokens · not live performance metrics</text></g>
 </svg>
