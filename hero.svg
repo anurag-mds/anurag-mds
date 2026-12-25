@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+<title id="title">Anurag Gupta | Exploring machine learning systems</title><desc id="desc">An editorial illustration of flowing signals and a layered computational system.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0d151e"/><stop offset="1" stop-color="#182e35"/></linearGradient>
+  <linearGradient id="edge"><stop stop-color="#8de2cc"/><stop offset=".65" stop-color="#4d948c"/><stop offset="1" stop-color="#204b54"/></linearGradient>
+  <radialGradient id="light"><stop stop-color="#5fceb2" stop-opacity=".24"/><stop offset="1" stop-color="#5fceb2" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#d4f5e9" stroke-opacity=".07"/></pattern>
+</defs>
+<rect x="1" y="1" width="1198" height="388" rx="22" fill="url(#bg)" stroke="#416b6c" stroke-width="2"/>
+<rect x="625" y="2" width="573" height="386" rx="20" fill="url(#grid)"/>
+<ellipse cx="930" cy="161" rx="290" ry="190" fill="url(#light)"/>
+<path d="M43 48H83" stroke="#8de2cc" stroke-width="2" stroke-linecap="round"/>
+<text x="100" y="54" font-family="monospace" font-size="16" letter-spacing="2" fill="#8de2cc">FIELD NOTES / 001</text>
+<text x="45" y="137" font-family="Georgia, serif" font-size="76" font-weight="400" fill="#f5f2e8">Anurag</text>
+<text x="45" y="214" font-family="Georgia, serif" font-size="76" font-weight="400" fill="#f5f2e8">Gupta<tspan fill="#8de2cc">.</tspan></text>
+<text x="49" y="258" font-family="Arial, sans-serif" font-size="21" fill="#c1d3d2">Exploring machine learning systems</text>
+<text x="49" y="292" font-family="Arial, sans-serif" font-size="18" fill="#9cb9b7">Numerical computing  /  Backend engineering</text>
+<rect x="48" y="321" width="306" height="36" rx="18" fill="#10242b" stroke="#547e7d"/><circle cx="68" cy="339" r="4" fill="#8de2cc"/><text x="82" y="344" font-size="15" font-family="monospace" fill="#c3e2db">B.Sc. Computer Science · 2028</text>
+<g transform="translate(655 4)">
+  <path d="M20 199C105 199 98 77 170 77S238 147 280 147 356 60 412 60 481 92 503 92" stroke="#4a797d" stroke-width="1.4" fill="none" stroke-dasharray="5 5"/>
+  <path d="M20 224C105 224 98 102 170 102S238 172 280 172 356 85 412 85 481 117 503 117" stroke="url(#edge)" stroke-width="2" fill="none"/>
+  <path d="M20 249C105 249 98 127 170 127S238 197 280 197 356 110 412 110 481 142 503 142" stroke="#4c8985" stroke-width="1.2" opacity=".66" fill="none"/>
+  <g fill="#8de2cc"><circle cx="170" cy="102" r="4"/><circle cx="280" cy="172" r="4"/><circle cx="412" cy="85" r="4"/></g>
+  <circle r="6" fill="#f5f2e8"><animateMotion path="M20 224C105 224 98 102 170 102S238 172 280 172 356 85 412 85 481 117 503 117" dur="7s" repeatCount="indefinite"/></circle>
+  <circle r="3.5" fill="#8de2cc"><animateMotion path="M20 249C105 249 98 127 170 127S238 197 280 197 356 110 412 110 481 142 503 142" begin="-3.5s" dur="7s" repeatCount="indefinite"/></circle>
+  <g stroke="#86ccbd" stroke-width="1.2" fill="#10262e" stroke-linejoin="round">
+    <path d="m195 266 108-44 108 44-108 44z" fill-opacity=".76"/><path d="m195 244 108-44 108 44-108 44z" fill-opacity=".86"/><path d="m195 222 108-44 108 44-108 44z" fill="#215052"/>
+    <path d="m249 222 54-22 54 22-54 22z" fill="#8de2cc" fill-opacity=".28" stroke="#8de2cc"/><path d="M303 200v44M249 222h108" opacity=".6"/>
+  </g>
+  <g font-family="monospace" fill="#a4c9c4" font-size="11" letter-spacing="1"><text x="20" y="182">INPUT</text><text x="224" y="143">TRANSFORM</text><text x="402" y="49">OUTPUT</text><text x="245" y="344">SYSTEM LAYERS</text></g>
+  <circle cx="303" cy="222" r="41" fill="none" stroke="#a1e9d5" stroke-width=".8" opacity=".4"><animate attributeName="r" values="30;53;30" dur="5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".5;.1;.5" dur="5s" repeatCount="indefinite"/></circle>
+</g>
+</svg>
